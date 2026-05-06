@@ -1,7 +1,7 @@
 <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
     <div class="container">
         <a class="navbar-brand fw-bold text-red fs-4" href="{{ route('home') }}">
-            <i class="fas fa-tint me-1"></i> ঐক্য ব্লাড ইউনিট
+            <i class="fas fa-tint me-1"></i> BloodSync
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-toggle="target"
             data-bs-target="#navbarNav">

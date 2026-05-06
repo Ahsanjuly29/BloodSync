@@ -6,7 +6,7 @@ export default defineConfig({
     plugins: [
         laravel({
             input: [
-                'resources/css/app.css', 
+                'resources/css/app.css',
                 'resources/js/app.js',
                 'resources/js/pwa-handler.js'
             ],
@@ -34,8 +34,8 @@ export default defineConfig({
                 ]
             },
             manifest: {
-                name: 'ঐক্য ব্লাড ইউনিট',
-                short_name: 'রক্ত২৪',
+                name: 'BloodSync',
+                short_name: '',
                 description: 'রক্তদাতা এবং গ্রহীতার মধ্যে দ্রুত সংযোগকারী প্ল্যাটফর্ম',
                 theme_color: '#FF0000',
                 background_color: '#8B0000',
